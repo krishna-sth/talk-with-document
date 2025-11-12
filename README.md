@@ -30,6 +30,8 @@ Upload a **PDF**, **DOCX**, or **TXT** file and ask questions — the app retrie
 ---
 
 ## Project Structure
+
+```text
 talk-with-your-documents/
 │
 ├── app.py                  # Main Streamlit app
@@ -39,7 +41,7 @@ talk-with-your-documents/
 ├── requirements.txt        # Project dependencies
 ├── .gitignore              # Files to ignore in Git
 └── README.md               # This file
-
+```
 
 ---
 
