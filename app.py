@@ -19,7 +19,7 @@ if not user_api_key:
 
 try:
     genai.configure(api_key=user_api_key)
-    chat_model = genai.GenerativeModel("gemini-2.0-flash-lite")
+    chat_model = genai.GenerativeModel("Gemini 1.5 Flash")
     dummy_response = chat_model.generate_content("Hello, Gemini!")
     st.sidebar.success("✅ Gemini API configured.")
 except Exception as e:
